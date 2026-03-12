@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isnad Chain Visualization</title>
+  <link rel="stylesheet" href="isnad_styles.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">📿</div>
+        <h1>Isnād <span>Network</span></h1>
+        <p class="sidebar-subtitle">Hadith Transmission Chains</p>
+      </div>
+
+      <div class="sidebar-content">
+
+        <div class="filter-section">
+          <div class="section-label">Filter by Region</div>
+          <div class="filter-controls" id="filterControls">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="stats-section">
+          <div class="section-label">Network Statistics</div>
+          <div id="networkStats"></div>
+        </div>
+
+        <div class="legend-section">
+          <div class="section-label">Legend</div>
+          <div id="regionLegend"></div>
+        </div>
+
+        <div class="help-section">
+          <div class="section-label">How to Use</div>
+          <ul class="help-list">
+            <li><span class="help-icon">🎯</span> Hover node → biography</li>
+            <li><span class="help-icon">👆</span> Click node → full details + chain texts</li>
+            <li><span class="help-icon">🎨</span> Dot color = narrator's region</li>
+            <li><span class="help-icon">〰️</span> Line color = chain's origin</li>
+            <li><span class="help-icon">⌨️</span> ESC → close panel</li>
+          </ul>
+        </div>
+
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+      <header class="canvas-header">
+        <div class="canvas-title" id="canvasTitle">
+          <span class="author">Jazib's</span> Isnād Network for the Four Caliph Thesis
+        </div>
+        <div class="canvas-controls">
+          <button class="control-btn" data-action="zoomIn">＋ Zoom</button>
+          <button class="control-btn" data-action="zoomOut">－ Zoom</button>
+          <button class="control-btn" data-action="reset">↺ Reset</button>
+        </div>
+      </header>
+
+      <div class="canvas-viewport" id="canvasViewport">
+        <div class="svg-wrapper" id="svgWrapper">
+          <svg id="chainSvg"></svg>
+        </div>
+      </div>
+
+      <!-- TOOLTIP -->
+      <div class="tooltip" id="tooltip"></div>
+
+      <!-- DETAIL PANEL -->
+      <div class="detail-panel" id="detailPanel">
+        <button class="detail-close" id="detailClose">✕</button>
+        <div class="detail-body" id="detailPanelContent"></div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="isnad_chain.js"></script>
+  <script src="isnad_app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1085 @@
+{
+  "narrators": {
+    "abu-salih": {
+      "name": "Abū Ṣāliḥ",
+      "nisba": "al-Saman",
+      "regions": ["Medina", "Kufa"],
+      "reliability": "thiqah",
+      "death": "d. ca. 101/719",
+      "birth": null,
+      "biography": "A major tābiʿī narrator, transmitter from Abū Hurayra. Known for his reliable memory and wide transmission network spanning Medina and Kufa."
+    },
+    "suhayl": {
+      "name": "Suhayl b. Abī Ṣāliḥ",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "ṣadūq",
+      "death": "d. ca. 138/755",
+      "birth": null,
+      "biography": "Son of Abū Ṣāliḥ al-Saman. A Medinan narrator considered generally reliable though some scholars noted occasional errors."
+    },
+    "ismail-ayyash": {
+      "name": "Ismāʿīl b. ʿAyyāsh",
+      "nisba": "al-Ḥimṣī",
+      "regions": ["Homs"],
+      "reliability": "ṣadūq",
+      "death": "d. ca. 181/797",
+      "birth": null,
+      "biography": "A major Homsi narrator and jurist. Reliable in transmissions from Syrian sources; considered weaker when transmitting from non-Syrians."
+    },
+    "abd-wahhab-dahhak": {
+      "name": "ʿAbd al-Wahhāb b. al-Ḍaḥḥāk al-Ḥimṣī",
+      "nisba": "al-Ḥimṣī",
+      "regions": ["Homs"],
+      "reliability": "ḍaʿīf",
+      "death": null,
+      "birth": null,
+      "biography": "A Homsi narrator appearing in chains 1 and 30. Considered weak by some critics, though he transmitted from reliable Homsi authorities."
+    },
+    "abu-muawiya": {
+      "name": "Abū Muʿāwiya al-Ḍarīr",
+      "nisba": "al-Kūfī",
+      "regions": ["Kufa"],
+      "reliability": "thiqah",
+      "death": "d. 195/810",
+      "birth": null,
+      "biography": "Muḥammad b. Khāzim, a blind Kufan scholar of wide repute. One of the most prolific transmitters from Hishām b. ʿUrwa. Considered highly reliable."
+    },
+    "zuhayr-harb": {
+      "name": "Zuhayr b. Ḥarb",
+      "nisba": "Abū Khaythama",
+      "regions": ["Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. 234/849",
+      "birth": null,
+      "biography": "A leading Baghdadi traditionist and companion of Aḥmad b. Ḥanbal. Highly trusted and prolific collector of hadith."
+    },
+    "abu-bakr-shaybah": {
+      "name": "Abū Bakr b. Abī Shayba",
+      "nisba": "al-Kūfī",
+      "regions": ["Kufa"],
+      "reliability": "thiqah",
+      "death": "d. 235/849",
+      "birth": null,
+      "biography": "ʿAbdallāh b. Muḥammad b. Abī Shayba. Prolific Kufan hadith collector; author of al-Muṣannaf. One of the most reliable narrators of his generation."
+    },
+    "nafic": {
+      "name": "Nāfiʿ",
+      "nisba": "mawlā Ibn ʿUmar",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. 117/735",
+      "birth": null,
+      "biography": "A freed slave (mawlā) of ʿAbdallāh b. ʿUmar and one of the most celebrated Medinan narrators. Considered among the most reliable links in Isnad scholarship; his chain Mālik–Nāfiʿ–Ibn ʿUmar is called the 'Golden Chain'."
+    },
+    "muhammad-suqa": {
+      "name": "Muḥammad b. Sūqa",
+      "nisba": "al-Kūfī",
+      "regions": ["Kufa", "Mecca"],
+      "reliability": "thiqah",
+      "death": null,
+      "birth": null,
+      "biography": "A narrator active in Kufa and Mecca, appearing in the chain transmitted via Abū Muʿāwiya and Abū Ḥafṣ."
+    },
+    "abu-hafs-shabi": {
+      "name": "Abū Ḥafṣ Muʿāwiya b. Ḥafṣ al-Shaʿbī",
+      "nisba": "al-Kūfī al-Ḥalabī",
+      "regions": ["Kufa", "Aleppo"],
+      "reliability": "unknown",
+      "death": null,
+      "birth": null,
+      "biography": "A transmitter active in both Kufa and Aleppo, appearing as an intermediary in chain 6."
+    },
+    "ahmad-himsi": {
+      "name": "Aḥmad b. Muḥammad al-Ḥimṣī",
+      "nisba": "al-Ḥimṣī",
+      "regions": ["Homs"],
+      "reliability": "unknown",
+      "death": null,
+      "birth": null,
+      "biography": "A Homsi collector appearing as the final link in chain 6."
+    },
+    "yazid-habib": {
+      "name": "Yazīd b. Abī Ḥabīb",
+      "nisba": "al-Miṣrī",
+      "regions": ["Egypt"],
+      "reliability": "thiqah",
+      "death": "d. 128/745",
+      "birth": null,
+      "biography": "A leading Egyptian narrator and jurist. Considered among the most reliable transmitters from Egypt; mufti of Egypt in his time."
+    },
+    "layth-saad": {
+      "name": "al-Layth b. Saʿd",
+      "nisba": "al-Miṣrī",
+      "regions": ["Egypt"],
+      "reliability": "thiqah",
+      "death": "d. 175/792",
+      "birth": null,
+      "biography": "The leading hadith scholar of Egypt in his era. Imām al-Shāfiʿī considered him more learned than Mālik. Extraordinarily reliable and prolific."
+    },
+    "baqiyya": {
+      "name": "Baqiyya b. al-Walīd",
+      "nisba": "al-Ḥimṣī",
+      "regions": ["Homs"],
+      "reliability": "muḥtalaṭ",
+      "death": "d. 197/812",
+      "birth": null,
+      "biography": "A Homsi narrator known for mixing (tadlīs) — concealing weak links. Reliable when he specifies his sources clearly, but treated with caution otherwise."
+    },
+    "amr-uthman": {
+      "name": "ʿAmr b. ʿUthmān",
+      "nisba": "al-Ḥimṣī",
+      "regions": ["Homs"],
+      "reliability": "unknown",
+      "death": "d. 250/864",
+      "birth": null,
+      "biography": "A Homsi narrator appearing as the terminal link in chains 7 and 23. Little biographical information preserved."
+    },
+    "abdallah-umari": {
+      "name": "ʿAbdallāh b. ʿUmar al-ʿUmarī",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "ḍaʿīf",
+      "death": "d. ca. 171/787",
+      "birth": null,
+      "biography": "A Medinan narrator and relative of Ibn ʿUmar. Generally considered weak (ḍaʿīf) by hadith critics, though he transmitted from notable authorities."
+    },
+    "marwan-tatari": {
+      "name": "Marwān b. Muḥammad al-Ṭāṭarī",
+      "nisba": "al-Dimashqī",
+      "regions": ["Damascus"],
+      "reliability": "thiqah",
+      "death": "d. 210/825",
+      "birth": null,
+      "biography": "A reliable Damascene narrator, known for his precision in hadith transmission."
+    },
+    "salama-shabib": {
+      "name": "Salama b. Shabīb",
+      "nisba": "al-Naysābūrī",
+      "regions": ["Mecca"],
+      "reliability": "thiqah",
+      "death": "d. ca. 247/861",
+      "birth": null,
+      "biography": "A reliable narrator based in Mecca, active in collecting hadith from Syrian and other sources."
+    },
+    "yahya-ansari": {
+      "name": "Yaḥyā b. Saʿīd al-Anṣārī",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. 143/760",
+      "birth": null,
+      "biography": "One of the foremost Medinan narrators of his generation. A judge and scholar of the highest reliability; transmitted from both Nāfiʿ and Sālim."
+    },
+    "sulayman-bilal": {
+      "name": "Sulaymān b. Bilāl",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. ca. 172/788",
+      "birth": null,
+      "biography": "A reliable Medinan narrator and freed slave of Muḥammad b. ʿUrwa. Trusted by major critics."
+    },
+    "hakam-musa": {
+      "name": "al-Ḥakam b. Mūsā",
+      "nisba": "al-Baghdādī",
+      "regions": ["Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. 232/847",
+      "birth": null,
+      "biography": "A reliable Baghdadi hadith collector, known for transmitting from Syrian authorities including Ismāʿīl b. ʿAyyāsh."
+    },
+    "abd-aziz-uwaysi": {
+      "name": "ʿAbd al-ʿAzīz b. ʿAbdallāh al-Uwaysī",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": null,
+      "birth": null,
+      "biography": "A Medinan narrator and transmitter from Sulaymān b. Bilāl. Reliable according to critics."
+    },
+    "yahya-hassan": {
+      "name": "Yaḥyā b. Ḥassān",
+      "nisba": "al-Dimashqī al-Miṣrī",
+      "regions": ["Damascus", "Egypt"],
+      "reliability": "thiqah",
+      "death": "d. ca. 208/823",
+      "birth": null,
+      "biography": "A narrator active in both Damascus and Egypt; reliable transmitter from Medinan sources."
+    },
+    "muhammad-miskin": {
+      "name": "Muḥammad b. Miskīn",
+      "nisba": "al-Baghdādī",
+      "regions": ["Baghdad"],
+      "reliability": "unknown",
+      "death": "d. between 241–250/855–864",
+      "birth": null,
+      "biography": "A Baghdadi narrator appearing as the terminal collector in chain 12."
+    },
+    "jasur": {
+      "name": "Jasur b. al-Ḥasan",
+      "nisba": "al-ʿIrāqī al-Shāmī",
+      "regions": ["Kufa", "Damascus"],
+      "reliability": "ḍaʿīf",
+      "death": null,
+      "birth": null,
+      "biography": "A narrator of Iraqi origin active in Syria. Considered weak (ḍaʿīf) by several critics."
+    },
+    "awzai": {
+      "name": "al-Awzāʿī",
+      "nisba": "al-Dimashqī al-Bayrūtī",
+      "regions": ["Damascus", "Beirut"],
+      "reliability": "thiqah",
+      "death": "d. ca. 157/774",
+      "birth": null,
+      "biography": "ʿAbd al-Raḥmān b. ʿAmr al-Awzāʿī. The leading legal scholar of Syria and imam of the Shami school of jurisprudence. Universally trusted."
+    },
+    "walid-muslim": {
+      "name": "al-Walīd b. Muslim",
+      "nisba": "al-Dimashqī",
+      "regions": ["Damascus"],
+      "reliability": "muḥtalaṭ",
+      "death": "d. 194/810",
+      "birth": null,
+      "biography": "A major Damascene narrator and student of al-Awzāʿī. Prolific but known for tadlīs (concealing weak links), especially in Awzāʿī traditions."
+    },
+    "walid-shujac": {
+      "name": "al-Walīd b. Shujāʿ b. al-Walīd",
+      "nisba": "al-Baghdādī",
+      "regions": ["Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. ca. 242/856",
+      "birth": null,
+      "biography": "A Baghdadi hadith collector, reliable transmitter from Damascene sources."
+    },
+    "hisham-ammar": {
+      "name": "Hishām b. ʿAmmār",
+      "nisba": "al-Dimashqī",
+      "regions": ["Damascus"],
+      "reliability": "ṣadūq",
+      "death": "d. 245/859",
+      "birth": null,
+      "biography": "Khaṭīb (preacher) of Damascus and major hadith collector. Generally reliable though some late-life concerns were noted."
+    },
+    "ubaydallah-umar": {
+      "name": "ʿUbaydallāh b. ʿUmar",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. 147/764",
+      "birth": null,
+      "biography": "ʿUbaydallāh b. ʿUmar b. Ḥafṣ al-ʿUmarī. One of the most reliable Medinan narrators, considered superior to his brother ʿAbdallāh b. ʿUmar al-ʿUmarī."
+    },
+    "abd-aziz-majishun": {
+      "name": "ʿAbd al-ʿAzīz b. ʿAbdallāh b. Abī Salama al-Mājishūn",
+      "nisba": "al-Madanī al-Baghdādī",
+      "regions": ["Medina", "Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. ca. 164/780",
+      "birth": null,
+      "biography": "A leading Medinan jurist and hadith scholar who later settled in Baghdad. Highly reliable."
+    },
+    "mansur-salama": {
+      "name": "Manṣūr b. Salama",
+      "nisba": "al-Baghdādī",
+      "regions": ["Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. 210/825",
+      "birth": null,
+      "biography": "A reliable Baghdadi narrator transmitting from Medinan authorities."
+    },
+    "shadhan": {
+      "name": "Shādhān",
+      "nisba": "al-Shāmī al-Baghdādī",
+      "regions": ["Damascus", "Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. 208/823",
+      "birth": null,
+      "biography": "A narrator of Syrian origin settled in Baghdad, reliable transmitter."
+    },
+    "muhammad-hatim": {
+      "name": "Muḥammad b. Ḥātim b. Bazīʿ",
+      "nisba": "al-Baghdādī",
+      "regions": ["Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. 249/863",
+      "birth": null,
+      "biography": "A Baghdadi hadith collector and reliable transmitter from Syrian and Medinan chains."
+    },
+    "uthman-shaybah": {
+      "name": "ʿUthmān b. Abī Shayba",
+      "nisba": "al-Kūfī al-Baghdādī",
+      "regions": ["Kufa", "Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. 239/853",
+      "birth": null,
+      "biography": "Brother of Abū Bakr b. Abī Shayba; prolific hadith scholar based in Kufa and Baghdad. Highly reliable."
+    },
+    "harith-umayr": {
+      "name": "al-Ḥārith b. ʿUmayr",
+      "nisba": "al-Baṣrī",
+      "regions": ["Basra"],
+      "reliability": "ṣadūq",
+      "death": null,
+      "birth": null,
+      "biography": "A Basran narrator transmitting from ʿUbaydallāh b. ʿUmar. Generally acceptable reliability."
+    },
+    "alaa-attar": {
+      "name": "al-ʿAlāʾ b. ʿAbd al-Jabbār al-ʿAṭṭār",
+      "nisba": "al-Baṣrī",
+      "regions": ["Basra"],
+      "reliability": "thiqah",
+      "death": null,
+      "birth": null,
+      "biography": "A reliable Basran narrator."
+    },
+    "ahmad-dawraqi": {
+      "name": "Aḥmad b. Ibrāhīm al-Dawraqī",
+      "nisba": "al-Baghdādī",
+      "regions": ["Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. 246/860",
+      "birth": null,
+      "biography": "A reliable Baghdadi hadith collector, transmitting primarily from Basran authorities."
+    },
+    "salim": {
+      "name": "Sālim b. ʿAbdallāh b. ʿUmar",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. 106/724",
+      "birth": null,
+      "biography": "Son of ʿAbdallāh b. ʿUmar and one of the Seven Jurists of Medina. Universally considered among the most reliable narrators of his generation."
+    },
+    "zuhri": {
+      "name": "Ibn Shihāb al-Zuhrī",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. 124/742",
+      "birth": null,
+      "biography": "Muḥammad b. Muslim b. Shihāb al-Zuhrī. The foremost hadith scholar of his era; a central pillar of the classical Isnad system. Collected hadith on behalf of the Umayyad caliphs. Universally trusted."
+    },
+    "muhammad-atiq": {
+      "name": "Muḥammad b. Abī ʿAtīq",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": null,
+      "birth": null,
+      "biography": "A Medinan narrator transmitting from al-Zuhrī, considered reliable."
+    },
+    "abu-bakr-uwaysi": {
+      "name": "Abū Bakr b. Abī Uways",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. 202/817",
+      "birth": null,
+      "biography": "A reliable Medinan narrator transmitting from Sulaymān b. Bilāl."
+    },
+    "ismail-uwaysi": {
+      "name": "Ismāʿīl b. Abī Uways",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "ṣadūq",
+      "death": "d. 226/840",
+      "birth": null,
+      "biography": "Nephew of Mālik b. Anas. Transmitted widely from Medinan authorities. Some critics noted weakness; al-Bukhārī nonetheless recorded from him."
+    },
+    "abdallah-shabib": {
+      "name": "ʿAbdallāh b. Shabīb",
+      "nisba": "al-Makkī al-Baṣrī",
+      "regions": ["Mecca", "Basra"],
+      "reliability": "ḍaʿīf",
+      "death": null,
+      "birth": null,
+      "biography": "A narrator active in Mecca and Basra appearing as the terminal link in chain 21a. Considered weak by hadith critics."
+    },
+    "abu-nadr": {
+      "name": "Abū al-Naḍr Hāshim b. al-Qāsim",
+      "nisba": "al-Baghdādī",
+      "regions": ["Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. 207/823",
+      "birth": null,
+      "biography": "A highly reliable Baghdadi narrator transmitting from Egyptian authorities including al-Layth b. Saʿd."
+    },
+    "yunus-bukayr": {
+      "name": "Yūnus b. Bukayr",
+      "nisba": "al-Kūfī",
+      "regions": ["Kufa"],
+      "reliability": "ṣadūq",
+      "death": "d. 199/814",
+      "birth": null,
+      "biography": "A Kufan narrator and transmitter of Ibn Isḥāq's Sīra. Generally reliable."
+    },
+    "anbasa": {
+      "name": "Anbasa b. Khālid",
+      "nisba": "al-Aylī",
+      "regions": ["Ayla"],
+      "reliability": "thiqah",
+      "death": "d. 197/812",
+      "birth": null,
+      "biography": "A narrator based in Ayla (Aqaba), reliable transmitter from Syrian and Egyptian sources."
+    },
+    "ahmad-misri": {
+      "name": "Aḥmad b. Ṣāliḥ al-Miṣrī",
+      "nisba": "al-Miṣrī",
+      "regions": ["Egypt"],
+      "reliability": "thiqah",
+      "death": "d. 248/862",
+      "birth": null,
+      "biography": "A leading Egyptian hadith scholar. Aḥmad b. Ḥanbal praised him highly. Reliable and prolific."
+    },
+    "shuayb": {
+      "name": "Shuʿayb b. Abī Ḥamza",
+      "nisba": "al-Ḥimṣī",
+      "regions": ["Homs"],
+      "reliability": "thiqah",
+      "death": "d. ca. 162/778",
+      "birth": null,
+      "biography": "A reliable Homsi narrator and secretary to the Umayyad court. Among the most trusted Syrian transmitters from al-Zuhrī."
+    },
+    "bishr-shuayb": {
+      "name": "Bishr b. Shuʿayb",
+      "nisba": "al-Ḥimṣī",
+      "regions": ["Homs"],
+      "reliability": "thiqah",
+      "death": "d. ca. 213/828",
+      "birth": null,
+      "biography": "Son of Shuʿayb b. Abī Ḥamza. Reliable Homsi narrator continuing his father's transmission chains."
+    },
+    "yazid-qurra": {
+      "name": "Yazīd b. Qurra",
+      "nisba": "unknown",
+      "regions": ["Homs"],
+      "reliability": "unknown",
+      "death": null,
+      "birth": null,
+      "biography": "An otherwise unidentified narrator appearing in chain 24."
+    },
+    "abdallah-harrani": {
+      "name": "ʿAbdallāh b. al-Ḥasan al-Ḥarrānī",
+      "nisba": "al-Baghdādī",
+      "regions": ["Baghdad"],
+      "reliability": "unknown",
+      "death": "d. 295/908",
+      "birth": null,
+      "biography": "A late Baghdadi collector appearing as the terminal link in chain 24."
+    },
+    "qasim-muhammad": {
+      "name": "al-Qāsim b. Muḥammad",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. 108/726",
+      "birth": null,
+      "biography": "One of the Seven Jurists of Medina. Grandson of Abū Bakr al-Ṣiddīq. Universally trusted."
+    },
+    "qurra-khalid": {
+      "name": "Qurra b. Khālid",
+      "nisba": "al-Baṣrī",
+      "regions": ["Basra"],
+      "reliability": "thiqah",
+      "death": "d. 154/770",
+      "birth": null,
+      "biography": "A reliable Basran narrator."
+    },
+    "abd-rahman-mahdi": {
+      "name": "ʿAbd al-Raḥmān b. Mahdī",
+      "nisba": "al-Baṣrī",
+      "regions": ["Basra"],
+      "reliability": "thiqah",
+      "death": "d. 198/814",
+      "birth": null,
+      "biography": "One of the foremost hadith critics of his era. A leading Basran scholar of transmission and rijāl criticism."
+    },
+    "muhammad-rifai": {
+      "name": "Muḥammad b. Yazīd al-Rifāʿī",
+      "nisba": "al-Kūfī al-Baṣrī",
+      "regions": ["Kufa", "Basra"],
+      "reliability": "unknown",
+      "death": "d. 248/862",
+      "birth": null,
+      "biography": "A narrator active in Kufa and Basra appearing as terminal link in chain 27."
+    },
+    "majishun-senior": {
+      "name": "al-Mājishūn",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. ca. 120–129/737–747",
+      "birth": null,
+      "biography": "ʿAbd al-ʿAzīz b. ʿAbdallāh b. Abī Salama (the elder al-Mājishūn). A reliable Medinan jurist."
+    },
+    "ibn-majishun": {
+      "name": "Ibn al-Mājishūn Yūsuf",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "thiqah",
+      "death": "d. 185/801",
+      "birth": null,
+      "biography": "Son of al-Mājishūn the elder. A reliable Medinan narrator."
+    },
+    "abu-mamar": {
+      "name": "Abū Maʿmar Ismāʿīl b. Ibrāhīm",
+      "nisba": "al-Baghdādī",
+      "regions": ["Baghdad"],
+      "reliability": "thiqah",
+      "death": "d. 236/850",
+      "birth": null,
+      "biography": "A reliable Baghdadi narrator and hadith collector."
+    },
+    "ibn-sirin": {
+      "name": "Muḥammad b. Sīrīn",
+      "nisba": "al-Baṣrī",
+      "regions": ["Basra"],
+      "reliability": "thiqah",
+      "death": "d. 110/728",
+      "birth": null,
+      "biography": "The famous tābiʿī scholar of Basra, known for dream interpretation and piety. Universally trusted as a narrator."
+    },
+    "hasan-dinar": {
+      "name": "al-Ḥasan b. Dīnār",
+      "nisba": "al-Baṣrī",
+      "regions": ["Basra"],
+      "reliability": "ḍaʿīf",
+      "death": null,
+      "birth": null,
+      "biography": "A Basran narrator considered weak (ḍaʿīf) by hadith critics."
+    },
+    "shayban-ubull": {
+      "name": "Shaybān b. Abī Shayba al-Ubullī",
+      "nisba": "al-Baṣrī",
+      "regions": ["Basra", "Ayla"],
+      "reliability": "unknown",
+      "death": "d. ca. 236/850",
+      "birth": null,
+      "biography": "A narrator of Basran or Aylan origin appearing as terminal link in chain 29."
+    },
+    "abu-hurayra": {
+      "name": "Abū Hurayra",
+      "nisba": "al-Dawsī",
+      "regions": ["Medina"],
+      "reliability": "sahabi",
+      "death": "d. 58/678",
+      "birth": null,
+      "biography": "The Companion of the Prophet who narrated the greatest number of hadith. A close companion who memorized everything the Prophet said. His reliability was affirmed by the Prophet himself."
+    },
+    "umar-khazzaz": {
+      "name": "ʿUmar b. ʿUbayd al-Khazzāz",
+      "nisba": "al-Baṣrī al-Makkī",
+      "regions": ["Basra", "Mecca"],
+      "reliability": "unknown",
+      "death": null,
+      "birth": null,
+      "biography": "A narrator active in Basra and Mecca appearing in chain 31."
+    },
+    "abu-abd-rahman-muqri": {
+      "name": "Abū ʿAbd al-Raḥmān al-Muqriʾ",
+      "nisba": "al-Baṣrī al-Makkī",
+      "regions": ["Basra", "Mecca"],
+      "reliability": "thiqah",
+      "death": "d. ca. 213/828",
+      "birth": null,
+      "biography": "ʿAbdallāh b. Yazīd al-Muqriʾ. A reliable narrator active in Basra and Mecca."
+    },
+    "ibn-umar": {
+      "name": "ʿAbdallāh b. ʿUmar",
+      "nisba": "al-Madanī",
+      "regions": ["Medina"],
+      "reliability": "sahabi",
+      "death": "d. 73/693",
+      "birth": null,
+      "biography": "Son of the Caliph ʿUmar b. al-Khaṭṭāb. One of the greatest Companions and most prolific narrators. Known for his strict adherence to the Prophetic example. The authority behind most of these chains."
+    }
+  },
+
+  "chains": [
+    {
+      "id": "chain-1",
+      "reference": "Chain 1 (Homs)",
+      "catalogLocation": "Homs",
+      "rootNarrator": "ibn-umar",
+      "narrators": ["abu-salih", "suhayl", "ismail-ayyash", "abd-wahhab-dahhak"],
+      "narratorsDetail": [
+        {"narId":"abu-salih","name":"Abū Ṣāliḥ","order":1,"regions":["Medina","Kufa"],"reliability":"thiqah"},
+        {"narId":"suhayl","name":"Suhayl","order":2,"regions":["Medina"],"reliability":"ṣadūq"},
+        {"narId":"ismail-ayyash","name":"Ismāʿīl b. ʿAyyāsh","order":3,"regions":["Homs"],"reliability":"ṣadūq"},
+        {"narId":"abd-wahhab-dahhak","name":"ʿAbd al-Wahhāb b. al-Ḍaḥḥāk","order":4,"regions":["Homs"],"reliability":"ḍaʿīf"}
+      ],
+      "text": "Kunnā nataḥaddathu ʿalā ʿahd rasūl Allāh inna khayr hādhihi al-umma baʿd nabiyyihā Abū Bakr wa-ʿUmar wa-ʿUthmān fa-yablughu dhālik al-nabī fa-lā yunkiruhu ʿalaynā.",
+      "textEnglish": "We used to say in the time of the Messenger of God that the best of this community after its Prophet was Abū Bakr, then ʿUmar, then ʿUthmān — and this would reach the Prophet and he would not reproach us for it."
+    },
+    {
+      "id": "chain-2",
+      "reference": "AH 58 (Kufa)",
+      "catalogLocation": "Kufa",
+      "rootNarrator": "ibn-umar",
+      "narrators": ["abu-salih", "suhayl", "abu-muawiya"],
+      "narratorsDetail": [
+        {"narId":"abu-salih","name":"Abū Ṣāliḥ","order":1,"regions":["Medina","Kufa"],"reliability":"thiqah"},
+        {"narId":"suhayl","name":"Suhayl","order":2,"regions":["Medina"],"reliability":"ṣadūq"},
+        {"narId":"abu-muawiya","name":"Abū Muʿāwiya","order":3,"regions":["Kufa"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā naʿuddu wa-rasūl Allāh ḥayy wa-aṣḥābuhu mutawāfirūn Abū Bakr wa-ʿUmar wa-ʿUthmān thumma naskutu.",
+      "textEnglish": "We used to count — while the Messenger of God was alive and his Companions were abundant — Abū Bakr, then ʿUmar, then ʿUthmān, then we would fall silent."
+    },
+    {
+      "id": "chain-3",
+      "reference": "AY 5784 (Kufa)",
+      "catalogLocation": "Kufa",
+      "rootNarrator": "ibn-umar",
+      "narrators": ["abu-salih", "suhayl", "abu-muawiya", "zuhayr-harb"],
+      "narratorsDetail": [
+        {"narId":"abu-salih","name":"Abū Ṣāliḥ","order":1,"regions":["Medina","Kufa"],"reliability":"thiqah"},
+        {"narId":"suhayl","name":"Suhayl","order":2,"regions":["Medina"],"reliability":"ṣadūq"},
+        {"narId":"abu-muawiya","name":"Abū Muʿāwiya","order":3,"regions":["Kufa"],"reliability":"thiqah"},
+        {"narId":"zuhayr-harb","name":"Zuhayr b. Ḥarb","order":4,"regions":["Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā naʿuddu wa-rasūl Allāh ḥayy wa-aṣḥābuhu mutawāfirūn Abū Bakr wa-ʿUmar wa-ʿUthmān thumma naskutu.",
+      "textEnglish": "We used to count — while the Messenger of God was alive and his Companions were abundant — Abū Bakr, then ʿUmar, then ʿUthmān, then we would fall silent."
+    },
+    {
+      "id": "chain-4",
+      "reference": "IAShayba 32534 (Kufa)",
+      "catalogLocation": "Kufa",
+      "rootNarrator": "ibn-umar",
+      "narrators": ["abu-salih", "suhayl", "abu-muawiya"],
+      "narratorsDetail": [
+        {"narId":"abu-salih","name":"Abū Ṣāliḥ","order":1,"regions":["Medina","Kufa"],"reliability":"thiqah"},
+        {"narId":"suhayl","name":"Suhayl","order":2,"regions":["Medina"],"reliability":"ṣadūq"},
+        {"narId":"abu-muawiya","name":"Abū Muʿāwiya","order":3,"regions":["Kufa"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā naʿuddu wa-rasūl Allāh ḥayy wa-aṣḥābuhu mutawāfirūn Abā Bakr wa-ʿUmar wa-ʿUthmān thumma naskutu.",
+      "textEnglish": "We used to count — while the Messenger of God was alive and his Companions were abundant — Abū Bakr, then ʿUmar, then ʿUthmān, then we would fall silent."
+    },
+    {
+      "id": "chain-5",
+      "reference": "IAʿĀṣim 1195 (Kufa)",
+      "catalogLocation": "Kufa",
+      "rootNarrator": "ibn-umar",
+      "narrators": ["abu-salih", "suhayl", "abu-muawiya", "abu-bakr-shaybah"],
+      "narratorsDetail": [
+        {"narId":"abu-salih","name":"Abū Ṣāliḥ","order":1,"regions":["Medina","Kufa"],"reliability":"thiqah"},
+        {"narId":"suhayl","name":"Suhayl","order":2,"regions":["Medina"],"reliability":"ṣadūq"},
+        {"narId":"abu-muawiya","name":"Abū Muʿāwiya","order":3,"regions":["Kufa"],"reliability":"thiqah"},
+        {"narId":"abu-bakr-shaybah","name":"Abū Bakr b. Abī Shayba","order":4,"regions":["Kufa"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā naʿuddu wa-rasūl Allāh ḥayy Abū Bakr wa-ʿUmar wa-ʿUthmān thumma naskutu.",
+      "textEnglish": "We used to count — while the Messenger of God was alive — Abū Bakr, then ʿUmar, then ʿUthmān, then we would fall silent."
+    },
+    {
+      "id": "chain-6",
+      "reference": "AH 401 (Kufa–Homs)",
+      "catalogLocation": "Homs",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "muhammad-suqa", "abu-muawiya", "abu-hafs-shabi", "ahmad-himsi"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"muhammad-suqa","name":"Muḥammad b. Sūqa","order":2,"regions":["Kufa","Mecca"],"reliability":"thiqah"},
+        {"narId":"abu-muawiya","name":"Abū Muʿāwiya","order":3,"regions":["Kufa"],"reliability":"thiqah"},
+        {"narId":"abu-hafs-shabi","name":"Abū Ḥafṣ al-Shaʿbī","order":4,"regions":["Kufa","Aleppo"],"reliability":"unknown"},
+        {"narId":"ahmad-himsi","name":"Aḥmad b. Muḥammad al-Ḥimṣī","order":5,"regions":["Homs"],"reliability":"unknown"}
+      ],
+      "text": "Kunnā naʿuddu ʿalā ʿahd rasūl Allāh Abū Bakr wa-ʿUmar wa-ʿUthmān thumma naskutu.",
+      "textEnglish": "We used to count in the time of the Messenger of God: Abū Bakr, then ʿUmar, then ʿUthmān, then we would fall silent."
+    },
+    {
+      "id": "chain-7",
+      "reference": "IAʿĀṣim 1193 (Egypt–Homs)",
+      "catalogLocation": "Homs",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "yazid-habib", "layth-saad", "baqiyya", "amr-uthman"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"yazid-habib","name":"Yazīd b. Abī Ḥabīb","order":2,"regions":["Egypt"],"reliability":"thiqah"},
+        {"narId":"layth-saad","name":"al-Layth b. Saʿd","order":3,"regions":["Egypt"],"reliability":"thiqah"},
+        {"narId":"baqiyya","name":"Baqiyya b. al-Walīd","order":4,"regions":["Homs"],"reliability":"muḥtalaṭ"},
+        {"narId":"amr-uthman","name":"ʿAmr b. ʿUthmān","order":5,"regions":["Homs"],"reliability":"unknown"}
+      ],
+      "text": "Kunnā nataḥaddathu ʿalā ʿahd rasūl Allāh annahu khayr hādhihi al-umma baʿd nabiyyihā Abū Bakr thumma ʿUmar thumma ʿUthmān fa-yablughu dhālik al-nabī fa-lā yunkiruhu.",
+      "textEnglish": "We used to say in the time of the Messenger of God that the best of this community after its Prophet was Abū Bakr, then ʿUmar, then ʿUthmān — and this would reach the Prophet and he would not reproach [us]."
+    },
+    {
+      "id": "chain-8",
+      "reference": "AH 63 (Medina–Damascus)",
+      "catalogLocation": "Damascus",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "abdallah-umari", "marwan-tatari", "salama-shabib"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"abdallah-umari","name":"ʿAbdallāh b. ʿUmar al-ʿUmarī","order":2,"regions":["Medina"],"reliability":"ḍaʿīf"},
+        {"narId":"marwan-tatari","name":"Marwān b. Muḥammad al-Ṭāṭarī","order":3,"regions":["Damascus"],"reliability":"thiqah"},
+        {"narId":"salama-shabib","name":"Salama b. Shabīb","order":4,"regions":["Mecca"],"reliability":"thiqah"}
+      ],
+      "text": "Mā kunnā nakhtalifu fī ʿahd rasūl Allāh anna al-khalīfa baʿd rasūl Allāh Abū Bakr wa-anna al-khalīfa baʿd Abī Bakr ʿUmar wa-anna al-khalīfa baʿd ʿUmar ʿUthmān.",
+      "textEnglish": "We never disagreed in the time of the Messenger of God that the caliph after the Messenger of God would be Abū Bakr, and the caliph after Abū Bakr ʿUmar, and the caliph after ʿUmar ʿUthmān."
+    },
+    {
+      "id": "chain-9",
+      "reference": "AH 57 (Medina–Homs)",
+      "catalogLocation": "Homs",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "yahya-ansari", "ismail-ayyash", "hakam-musa"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"yahya-ansari","name":"Yaḥyā b. Saʿīd al-Anṣārī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"ismail-ayyash","name":"Ismāʿīl b. ʿAyyāsh","order":3,"regions":["Homs"],"reliability":"ṣadūq"},
+        {"narId":"hakam-musa","name":"al-Ḥakam b. Mūsā","order":4,"regions":["Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā nataḥaddathu ʿalā ʿahd rasūl Allāh inna khayr hādhihi al-umma baʿd nabiyyihā Abū Bakr wa-ʿUmar wa-ʿUthmān.",
+      "textEnglish": "We used to say in the time of the Messenger of God that the best of this community after its Prophet was Abū Bakr, then ʿUmar, then ʿUthmān."
+    },
+    {
+      "id": "chain-10",
+      "reference": "AH 53 (Medina–Damascus)",
+      "catalogLocation": "Damascus",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "yahya-ansari", "sulayman-bilal", "marwan-tatari", "salama-shabib"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"yahya-ansari","name":"Yaḥyā b. Saʿīd al-Anṣārī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"sulayman-bilal","name":"Sulaymān b. Bilāl","order":3,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"marwan-tatari","name":"Marwān b. Muḥammad al-Ṭāṭarī","order":4,"regions":["Damascus"],"reliability":"thiqah"},
+        {"narId":"salama-shabib","name":"Salama b. Shabīb","order":5,"regions":["Mecca"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā nufaḍḍilu ʿalā ʿahd rasūl Allāh Abā Bakr wa-ʿUmar wa-ʿUthmān thumma lā nufaḍḍilu aḥadan ʿalā aḥad.",
+      "textEnglish": "We used to prefer, in the time of the Messenger of God, Abū Bakr, then ʿUmar, then ʿUthmān — then we would not prefer anyone over anyone else."
+    },
+    {
+      "id": "chain-11",
+      "reference": "Bukh 3655 (Medina)",
+      "catalogLocation": "Medina",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "yahya-ansari", "sulayman-bilal", "abd-aziz-uwaysi"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"yahya-ansari","name":"Yaḥyā b. Saʿīd al-Anṣārī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"sulayman-bilal","name":"Sulaymān b. Bilāl","order":3,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"abd-aziz-uwaysi","name":"ʿAbd al-ʿAzīz b. ʿAbdallāh al-Uwaysī","order":4,"regions":["Medina"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā nukhayyiru bayna al-nās fī zaman al-nabī fa-nukhayyiru Abā Bakr thumma ʿUmar b. al-Khaṭṭāb thumma ʿUthmān b. ʿAffān.",
+      "textEnglish": "We used to rank people in the time of the Prophet, ranking Abū Bakr first, then ʿUmar b. al-Khaṭṭāb, then ʿUthmān b. ʿAffān."
+    },
+    {
+      "id": "chain-12",
+      "reference": "IAʿĀṣim 1192 (Medina–Baghdad)",
+      "catalogLocation": "Baghdad",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "yahya-ansari", "sulayman-bilal", "yahya-hassan", "muhammad-miskin"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"yahya-ansari","name":"Yaḥyā b. Saʿīd al-Anṣārī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"sulayman-bilal","name":"Sulaymān b. Bilāl","order":3,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"yahya-hassan","name":"Yaḥyā b. Ḥassān","order":4,"regions":["Damascus","Egypt"],"reliability":"thiqah"},
+        {"narId":"muhammad-miskin","name":"Muḥammad b. Miskīn","order":5,"regions":["Baghdad"],"reliability":"unknown"}
+      ],
+      "text": "Kunnā nukhayyiru bayna al-nās fī zamān al-nabī fa-nukhayyiru Abā Bakr thumma ʿUmar thumma ʿUthmān.",
+      "textEnglish": "We used to rank people in the time of the Prophet, ranking Abū Bakr first, then ʿUmar, then ʿUthmān."
+    },
+    {
+      "id": "chain-13",
+      "reference": "AH 62 (Damascus)",
+      "catalogLocation": "Damascus",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "jasur", "awzai", "walid-muslim", "walid-shujac"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"jasur","name":"Jasur b. al-Ḥasan","order":2,"regions":["Kufa","Damascus"],"reliability":"ḍaʿīf"},
+        {"narId":"awzai","name":"al-Awzāʿī","order":3,"regions":["Damascus","Beirut"],"reliability":"thiqah"},
+        {"narId":"walid-muslim","name":"al-Walīd b. Muslim","order":4,"regions":["Damascus"],"reliability":"muḥtalaṭ"},
+        {"narId":"walid-shujac","name":"al-Walīd b. Shujāʿ","order":5,"regions":["Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā nufāḍilu ʿalā ʿahd rasūl Allāh Abā Bakr wa-ʿUmar wa-ʿUthmān thumma lā nufaḍḍilu aḥadan ʿalā aḥad.",
+      "textEnglish": "We used to prefer, in the time of the Messenger of God, Abū Bakr, then ʿUmar, then ʿUthmān — then we would not prefer anyone over anyone else."
+    },
+    {
+      "id": "chain-14",
+      "reference": "IAʿĀṣim 1194 (Damascus)",
+      "catalogLocation": "Damascus",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "jasur", "awzai", "walid-muslim", "hisham-ammar"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"jasur","name":"Jasur b. al-Ḥasan","order":2,"regions":["Kufa","Damascus"],"reliability":"ḍaʿīf"},
+        {"narId":"awzai","name":"al-Awzāʿī","order":3,"regions":["Damascus","Beirut"],"reliability":"thiqah"},
+        {"narId":"walid-muslim","name":"al-Walīd b. Muslim","order":4,"regions":["Damascus"],"reliability":"muḥtalaṭ"},
+        {"narId":"hisham-ammar","name":"Hishām b. ʿAmmār","order":5,"regions":["Damascus"],"reliability":"ṣadūq"}
+      ],
+      "text": "Kunnā nufaḍḍilu ʿalā ʿahd rasūl Allāh Abā Bakr wa-ʿUmar wa-ʿUthmān thumma lā nufaḍḍilu aḥadan ʿalā aḥad.",
+      "textEnglish": "We used to prefer, in the time of the Messenger of God, Abū Bakr, then ʿUmar, then ʿUthmān — then we would not prefer anyone over anyone else."
+    },
+    {
+      "id": "chain-16",
+      "reference": "AH 54 (Medina–Baghdad)",
+      "catalogLocation": "Baghdad",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "ubaydallah-umar", "abd-aziz-majishun", "mansur-salama"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"ubaydallah-umar","name":"ʿUbaydallāh b. ʿUmar","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"abd-aziz-majishun","name":"ʿAbd al-ʿAzīz b. Abī Salama al-Mājishūn","order":3,"regions":["Medina","Baghdad"],"reliability":"thiqah"},
+        {"narId":"mansur-salama","name":"Manṣūr b. Salama","order":4,"regions":["Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā fī zamān al-nabī lā naʿdilu baʿd al-nabī bi-Abī Bakr thumma ʿUmar thumma ʿUthmān thumma natruku wa-lā nufāḍilu baynahum.",
+      "textEnglish": "We were, in the time of the Prophet, not equating anyone with Abū Bakr after the Prophet, then ʿUmar, then ʿUthmān — then we would leave off and not prefer among them."
+    },
+    {
+      "id": "chain-17",
+      "reference": "Bukh 3698 (Medina–Baghdad)",
+      "catalogLocation": "Baghdad",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "ubaydallah-umar", "abd-aziz-majishun", "shadhan", "muhammad-hatim"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"ubaydallah-umar","name":"ʿUbaydallāh b. ʿUmar","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"abd-aziz-majishun","name":"ʿAbd al-ʿAzīz b. Abī Salama al-Mājishūn","order":3,"regions":["Medina","Baghdad"],"reliability":"thiqah"},
+        {"narId":"shadhan","name":"Shādhān","order":4,"regions":["Damascus","Baghdad"],"reliability":"thiqah"},
+        {"narId":"muhammad-hatim","name":"Muḥammad b. Ḥātim b. Bazīʿ","order":5,"regions":["Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā fī zaman al-nabī lā naʿdilu bi-Abī Bakr aḥadan thumma ʿUmar thumma ʿUthmān thumma natruku wa-lā nufāḍilu baynahum.",
+      "textEnglish": "We were, in the time of the Prophet, not equating anyone with Abū Bakr, then ʿUmar, then ʿUthmān — then we would leave off and not prefer among them."
+    },
+    {
+      "id": "chain-18",
+      "reference": "AD 4627 (Medina–Baghdad)",
+      "catalogLocation": "Baghdad",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "ubaydallah-umar", "abd-aziz-majishun", "shadhan", "uthman-shaybah"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"ubaydallah-umar","name":"ʿUbaydallāh b. ʿUmar","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"abd-aziz-majishun","name":"ʿAbd al-ʿAzīz b. Abī Salama al-Mājishūn","order":3,"regions":["Medina","Baghdad"],"reliability":"thiqah"},
+        {"narId":"shadhan","name":"Shādhān","order":4,"regions":["Damascus","Baghdad"],"reliability":"thiqah"},
+        {"narId":"uthman-shaybah","name":"ʿUthmān b. Abī Shayba","order":5,"regions":["Kufa","Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā fī zaman al-nabī lā naʿdilu bi-Abī Bakr aḥadan thumma ʿUmar thumma ʿUthmān thumma natruku wa-lā nufāḍilu baynahum.",
+      "textEnglish": "We were, in the time of the Prophet, not equating anyone with Abū Bakr, then ʿUmar, then ʿUthmān — then we would leave off and not prefer among them."
+    },
+    {
+      "id": "chain-19",
+      "reference": "Tir 3707 (Basra)",
+      "catalogLocation": "Basra",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "ubaydallah-umar", "harith-umayr", "alaa-attar", "ahmad-dawraqi"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"ubaydallah-umar","name":"ʿUbaydallāh b. ʿUmar","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"harith-umayr","name":"al-Ḥārith b. ʿUmayr","order":3,"regions":["Basra"],"reliability":"ṣadūq"},
+        {"narId":"alaa-attar","name":"al-ʿAlāʾ b. ʿAbd al-Jabbār","order":4,"regions":["Basra"],"reliability":"thiqah"},
+        {"narId":"ahmad-dawraqi","name":"Aḥmad b. Ibrāhīm al-Dawraqī","order":5,"regions":["Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā naqūlu wa-rasūl Allāh ḥayy Abū Bakr wa-ʿUmar wa-ʿUthmān.",
+      "textEnglish": "We used to say — while the Messenger of God was alive — Abū Bakr, then ʿUmar, then ʿUthmān."
+    },
+    {
+      "id": "chain-20",
+      "reference": "AH 55 (Basra)",
+      "catalogLocation": "Basra",
+      "rootNarrator": "nafic",
+      "narrators": ["nafic", "ubaydallah-umar", "harith-umayr", "alaa-attar", "ahmad-dawraqi"],
+      "narratorsDetail": [
+        {"narId":"nafic","name":"Nāfiʿ","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"ubaydallah-umar","name":"ʿUbaydallāh b. ʿUmar","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"harith-umayr","name":"al-Ḥārith b. ʿUmayr","order":3,"regions":["Basra"],"reliability":"ṣadūq"},
+        {"narId":"alaa-attar","name":"al-ʿAlāʾ b. ʿAbd al-Jabbār","order":4,"regions":["Basra"],"reliability":"thiqah"},
+        {"narId":"ahmad-dawraqi","name":"Aḥmad b. Ibrāhīm al-Dawraqī","order":5,"regions":["Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā naqūlu wa-rasūl Allāh ḥayy Abū Bakr wa-ʿUmar wa-ʿUthmān.",
+      "textEnglish": "We used to say — while the Messenger of God was alive — Abū Bakr, then ʿUmar, then ʿUthmān."
+    },
+    {
+      "id": "chain-21a",
+      "reference": "IAʿĀṣim 1191 (Medina)",
+      "catalogLocation": "Medina",
+      "rootNarrator": "salim",
+      "narrators": ["salim", "zuhri", "muhammad-atiq", "sulayman-bilal", "abu-bakr-uwaysi", "ismail-uwaysi", "abdallah-shabib"],
+      "narratorsDetail": [
+        {"narId":"salim","name":"Sālim b. ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"zuhri","name":"al-Zuhrī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"muhammad-atiq","name":"Muḥammad b. Abī ʿAtīq","order":3,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"sulayman-bilal","name":"Sulaymān b. Bilāl","order":4,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"abu-bakr-uwaysi","name":"Abū Bakr b. Abī Uways","order":5,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"ismail-uwaysi","name":"Ismāʿīl b. Abī Uways","order":6,"regions":["Medina"],"reliability":"ṣadūq"},
+        {"narId":"abdallah-shabib","name":"ʿAbdallāh b. Shabīb","order":7,"regions":["Mecca","Basra"],"reliability":"ḍaʿīf"}
+      ],
+      "text": "Kunnā nataḥaddathu wa-rasūl Allāh ḥayy inna afḍal umma baʿdahu Abū Bakr thumma ʿUmar thumma ʿUthmān.",
+      "textEnglish": "We used to say — while the Messenger of God was alive — that the best of the community after him was Abū Bakr, then ʿUmar, then ʿUthmān."
+    },
+    {
+      "id": "chain-21b",
+      "reference": "Ḥār 960 (Egypt)",
+      "catalogLocation": "Egypt",
+      "rootNarrator": "salim",
+      "narrators": ["salim", "zuhri", "yazid-habib", "layth-saad", "abu-nadr"],
+      "narratorsDetail": [
+        {"narId":"salim","name":"Sālim b. ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"zuhri","name":"al-Zuhrī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"yazid-habib","name":"Yazīd b. Abī Ḥabīb","order":3,"regions":["Egypt"],"reliability":"thiqah"},
+        {"narId":"layth-saad","name":"al-Layth b. Saʿd","order":4,"regions":["Egypt"],"reliability":"thiqah"},
+        {"narId":"abu-nadr","name":"Abū al-Naḍr Hāshim b. al-Qāsim","order":5,"regions":["Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā nufāḍilu bayna aṣḥāb rasūl Allāh ʿalā ʿahd rasūl Allāh fa-naqūlu idhā dhahaba Abū Bakr wa-ʿUmar wa-ʿUthmān istawā al-nās fa-yasmaʿu dhālika al-nabī fa-lā yunkiruhu ʿalaynā.",
+      "textEnglish": "We used to rank the Companions of the Messenger of God in his time, saying: when Abū Bakr, ʿUmar, and ʿUthmān were gone, all people would be equal — and the Prophet would hear this and not reproach us for it."
+    },
+    {
+      "id": "chain-22",
+      "reference": "AD 4628 (Kufa–Ayla)",
+      "catalogLocation": "Egypt",
+      "rootNarrator": "salim",
+      "narrators": ["salim", "zuhri", "yunus-bukayr", "anbasa", "ahmad-misri"],
+      "narratorsDetail": [
+        {"narId":"salim","name":"Sālim b. ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"zuhri","name":"al-Zuhrī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"yunus-bukayr","name":"Yūnus b. Bukayr","order":3,"regions":["Kufa"],"reliability":"ṣadūq"},
+        {"narId":"anbasa","name":"Anbasa b. Khālid","order":4,"regions":["Ayla"],"reliability":"thiqah"},
+        {"narId":"ahmad-misri","name":"Aḥmad b. Ṣāliḥ al-Miṣrī","order":5,"regions":["Egypt"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā naqūlu wa-rasūl Allāh ḥayy afḍal ummat al-nabī baʿdahu Abū Bakr thumma ʿUmar thumma ʿUthmān raḍiya Allāh ʿanhum.",
+      "textEnglish": "We used to say — while the Messenger of God was alive — that the best of the Prophet's community after him was Abū Bakr, then ʿUmar, then ʿUthmān, may God be pleased with them."
+    },
+    {
+      "id": "chain-23",
+      "reference": "IAʿĀṣim 1190 (Homs)",
+      "catalogLocation": "Homs",
+      "rootNarrator": "salim",
+      "narrators": ["salim", "zuhri", "shuayb", "bishr-shuayb", "amr-uthman"],
+      "narratorsDetail": [
+        {"narId":"salim","name":"Sālim b. ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"zuhri","name":"al-Zuhrī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"shuayb","name":"Shuʿayb b. Abī Ḥamza","order":3,"regions":["Homs"],"reliability":"thiqah"},
+        {"narId":"bishr-shuayb","name":"Bishr b. Shuʿayb","order":4,"regions":["Homs"],"reliability":"thiqah"},
+        {"narId":"amr-uthman","name":"ʿAmr b. ʿUthmān","order":5,"regions":["Homs"],"reliability":"unknown"}
+      ],
+      "text": "Afḍal ummat rasūl Allāh baʿdahu Abū Bakr thumma ʿUmar thumma ʿUthmān.",
+      "textEnglish": "The best of the Messenger of God's community after him was Abū Bakr, then ʿUmar, then ʿUthmān."
+    },
+    {
+      "id": "chain-24",
+      "reference": "AH 857 (Homs)",
+      "catalogLocation": "Homs",
+      "rootNarrator": "salim",
+      "narrators": ["salim", "zuhri", "shuayb", "bishr-shuayb", "yazid-qurra", "abdallah-harrani"],
+      "narratorsDetail": [
+        {"narId":"salim","name":"Sālim b. ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"zuhri","name":"al-Zuhrī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"shuayb","name":"Shuʿayb b. Abī Ḥamza","order":3,"regions":["Homs"],"reliability":"thiqah"},
+        {"narId":"bishr-shuayb","name":"Bishr b. Shuʿayb","order":4,"regions":["Homs"],"reliability":"thiqah"},
+        {"narId":"yazid-qurra","name":"Yazīd b. Qurra","order":5,"regions":["Homs"],"reliability":"unknown"},
+        {"narId":"abdallah-harrani","name":"ʿAbdallāh b. al-Ḥasan al-Ḥarrānī","order":6,"regions":["Baghdad"],"reliability":"unknown"}
+      ],
+      "text": "Kunnā nataḥaddathu ʿalā ʿahd rasūl Allāh anna khayr hādhihi al-umma baʿd nabiyyihā Abū Bakr thumma ʿUmar thumma ʿUthmān fa-yablughu dhālik al-nabī fa-lā yunkiruhu.",
+      "textEnglish": "We used to say in the time of the Messenger of God that the best of this community after its Prophet was Abū Bakr, then ʿUmar, then ʿUthmān — and this would reach the Prophet and he would not reproach [us]."
+    },
+    {
+      "id": "chain-25",
+      "reference": "AH 56 (Homs)",
+      "catalogLocation": "Homs",
+      "rootNarrator": "salim",
+      "narrators": ["salim", "zuhri", "shuayb", "bishr-shuayb"],
+      "narratorsDetail": [
+        {"narId":"salim","name":"Sālim b. ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"zuhri","name":"al-Zuhrī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"shuayb","name":"Shuʿayb b. Abī Ḥamza","order":3,"regions":["Homs"],"reliability":"thiqah"},
+        {"narId":"bishr-shuayb","name":"Bishr b. Shuʿayb","order":4,"regions":["Homs"],"reliability":"thiqah"}
+      ],
+      "text": "Innā qad kunnā naqūlu wa-rasūl Allāh ḥayy afḍal ummat rasūl Allāh baʿdahu Abū Bakr thumma ʿUmar thumma ʿUthmān.",
+      "textEnglish": "We used to say — while the Messenger of God was alive — that the best of the Messenger of God's community after him was Abū Bakr, then ʿUmar, then ʿUthmān."
+    },
+    {
+      "id": "chain-26",
+      "reference": "AH 64 (Homs)",
+      "catalogLocation": "Homs",
+      "rootNarrator": "salim",
+      "narrators": ["salim", "zuhri", "shuayb", "bishr-shuayb"],
+      "narratorsDetail": [
+        {"narId":"salim","name":"Sālim b. ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"zuhri","name":"al-Zuhrī","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"shuayb","name":"Shuʿayb b. Abī Ḥamza","order":3,"regions":["Homs"],"reliability":"thiqah"},
+        {"narId":"bishr-shuayb","name":"Bishr b. Shuʿayb","order":4,"regions":["Homs"],"reliability":"thiqah"}
+      ],
+      "text": "Jāʾanī rajul min al-Anṣār fī khilāfat ʿUthmān fa-kallamanī... innā kunnā naqūlu wa-rasūl Allāh ḥayy: afḍal ummat rasūl Allāh baʿdahu Abū Bakr thumma ʿUmar thumma ʿUthmān.",
+      "textEnglish": "A man from the Anṣār came to me during ʿUthmān's caliphate and spoke to me... [Ibn ʿUmar said:] We used to say — while the Messenger of God was alive — that the best of the Messenger of God's community after him was Abū Bakr, then ʿUmar, then ʿUthmān."
+    },
+    {
+      "id": "chain-27",
+      "reference": "AH 392 (Basra)",
+      "catalogLocation": "Basra",
+      "rootNarrator": "salim",
+      "narrators": ["salim", "qasim-muhammad", "qurra-khalid", "abd-rahman-mahdi", "muhammad-rifai"],
+      "narratorsDetail": [
+        {"narId":"salim","name":"Sālim b. ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"qasim-muhammad","name":"al-Qāsim b. Muḥammad","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"qurra-khalid","name":"Qurra b. Khālid","order":3,"regions":["Basra"],"reliability":"thiqah"},
+        {"narId":"abd-rahman-mahdi","name":"ʿAbd al-Raḥmān b. Mahdī","order":4,"regions":["Basra"],"reliability":"thiqah"},
+        {"narId":"muhammad-rifai","name":"Muḥammad b. Yazīd al-Rifāʿī","order":5,"regions":["Kufa","Basra"],"reliability":"unknown"}
+      ],
+      "text": "Annahu qāla ḥīna ḥuṣira ʿUthmān inna rasūl Allāh qubiḍa fa-naẓara al-muslimūn khayrahum fa-stakhlafūhu wa-huwa Abū Bakr...",
+      "textEnglish": "He said when ʿUthmān was besieged: The Messenger of God died, and the Muslims looked to the best among them and made him caliph — that was Abū Bakr. When Abū Bakr died, they looked to the best among them and made him caliph — that was ʿUmar. When ʿUmar died, they looked to the best among them and made him caliph — that was ʿUthmān. If you kill him, bring one better than him."
+    },
+    {
+      "id": "chain-28",
+      "reference": "AY 5602 (Medina)",
+      "catalogLocation": "Medina",
+      "rootNarrator": "ibn-umar",
+      "narrators": ["ibn-umar", "majishun-senior", "ibn-majishun", "abu-mamar"],
+      "narratorsDetail": [
+        {"narId":"ibn-umar","name":"ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"sahabi"},
+        {"narId":"majishun-senior","name":"al-Mājishūn","order":2,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"ibn-majishun","name":"Ibn al-Mājishūn Yūsuf","order":3,"regions":["Medina"],"reliability":"thiqah"},
+        {"narId":"abu-mamar","name":"Abū Maʿmar Ismāʿīl b. Ibrāhīm","order":4,"regions":["Baghdad"],"reliability":"thiqah"}
+      ],
+      "text": "Kāna rasūl Allāh wa-lā naʿdilu bihi aḥadan thumma naqūlu khayr al-nās Abū Bakr thumma ʿUmar thumma ʿUthmān thumma lā nufāḍilu.",
+      "textEnglish": "The Messenger of God was there and we would equate no one with him; then we would say the best of people is Abū Bakr, then ʿUmar, then ʿUthmān — then we would not rank further."
+    },
+    {
+      "id": "chain-29",
+      "reference": "AH 61 (Basra)",
+      "catalogLocation": "Basra",
+      "rootNarrator": "ibn-umar",
+      "narrators": ["ibn-umar", "ibn-sirin", "hasan-dinar", "shayban-ubull"],
+      "narratorsDetail": [
+        {"narId":"ibn-umar","name":"ʿAbdallāh b. ʿUmar","order":1,"regions":["Medina"],"reliability":"sahabi"},
+        {"narId":"ibn-sirin","name":"Muḥammad b. Sīrīn","order":2,"regions":["Basra"],"reliability":"thiqah"},
+        {"narId":"hasan-dinar","name":"al-Ḥasan b. Dīnār","order":3,"regions":["Basra"],"reliability":"ḍaʿīf"},
+        {"narId":"shayban-ubull","name":"Shaybān b. Abī Shayba","order":4,"regions":["Basra","Ayla"],"reliability":"unknown"}
+      ],
+      "text": "Kunnā naqūl idhā ʿadadnā aṣḥāb rasūl Allāh qulnā Abū Bakr wa-ʿUmar wa-ʿUthmān.",
+      "textEnglish": "We used to say, when we counted the Companions of the Messenger of God: Abū Bakr, then ʿUmar, then ʿUthmān."
+    },
+    {
+      "id": "chain-30",
+      "reference": "IAʿĀṣim 1197 (Homs)",
+      "catalogLocation": "Homs",
+      "rootNarrator": "abu-hurayra",
+      "narrators": ["abu-hurayra", "abu-salih", "suhayl", "ismail-ayyash", "abd-wahhab-dahhak"],
+      "narratorsDetail": [
+        {"narId":"abu-hurayra","name":"Abū Hurayra","order":1,"regions":["Medina"],"reliability":"sahabi"},
+        {"narId":"abu-salih","name":"Abū Ṣāliḥ","order":2,"regions":["Medina","Kufa"],"reliability":"thiqah"},
+        {"narId":"suhayl","name":"Suhayl","order":3,"regions":["Medina"],"reliability":"ṣadūq"},
+        {"narId":"ismail-ayyash","name":"Ismāʿīl b. ʿAyyāsh","order":4,"regions":["Homs"],"reliability":"ṣadūq"},
+        {"narId":"abd-wahhab-dahhak","name":"ʿAbd al-Wahhāb b. al-Ḍaḥḥāk","order":5,"regions":["Homs"],"reliability":"ḍaʿīf"}
+      ],
+      "text": "Kunnā nataḥaddathu ʿalā ʿahd rasūl Allāh inna khayr hādhihi al-umma baʿd nabiyyihā Abū Bakr wa-ʿUmar wa-ʿUthmān thumma naskutu.",
+      "textEnglish": "We used to say in the time of the Messenger of God that the best of this community after its Prophet was Abū Bakr, then ʿUmar, then ʿUthmān, then we would fall silent."
+    },
+    {
+      "id": "chain-31",
+      "reference": "Ḥār 959 (Basra–Mecca)",
+      "catalogLocation": "Mecca",
+      "rootNarrator": "abu-hurayra",
+      "narrators": ["abu-hurayra", "abu-salih", "suhayl", "umar-khazzaz", "abu-abd-rahman-muqri"],
+      "narratorsDetail": [
+        {"narId":"abu-hurayra","name":"Abū Hurayra","order":1,"regions":["Medina"],"reliability":"sahabi"},
+        {"narId":"abu-salih","name":"Abū Ṣāliḥ","order":2,"regions":["Medina","Kufa"],"reliability":"thiqah"},
+        {"narId":"suhayl","name":"Suhayl","order":3,"regions":["Medina"],"reliability":"ṣadūq"},
+        {"narId":"umar-khazzaz","name":"ʿUmar b. ʿUbayd al-Khazzāz","order":4,"regions":["Basra","Mecca"],"reliability":"unknown"},
+        {"narId":"abu-abd-rahman-muqri","name":"Abū ʿAbd al-Raḥmān al-Muqriʾ","order":5,"regions":["Basra","Mecca"],"reliability":"thiqah"}
+      ],
+      "text": "Kunnā maʿshar aṣḥāb rasūl Allāh wa-naḥnu mutawāfirūn naqūlu: afḍal hādhihi al-umma baʿd nabiyyihā Abū Bakr thumma ʿUmar thumma ʿUthmān thumma naskutu.",
+      "textEnglish": "We, the community of the Companions of the Messenger of God — while we were abundant — used to say: the best of this community after its Prophet is Abū Bakr, then ʿUmar, then ʿUthmān, then we would fall silent."
+    }
+  ]
+}
